@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Logo of the pureseqtmr R package: a hexagon sticker, 43.9 x 50.8 mm -->
+<svg xmlns="http://www.w3.org/2000/svg" width="518.6" height="600" viewBox="0 0 518.6 600">
+  <title>pureseqtmr</title>
+  <!-- Hexagon with border -->
+  <polygon points="259.3,6 513.4,153 513.4,447 259.3,594 5.2,447 5.2,153"
+           fill="#3d405b" stroke="#81b29a" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- A protein that crosses the membrane three times: its topology -->
+  <!-- The membrane: a lipid bilayer -->
+  <circle cx="110" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 107 234 v 24 M 113 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="110" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 107 296 v -24 M 113 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="132" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 129 234 v 24 M 135 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="132" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 129 296 v -24 M 135 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="154" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 151 234 v 24 M 157 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="154" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 151 296 v -24 M 157 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="176" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 173 234 v 24 M 179 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="176" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 173 296 v -24 M 179 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="198" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 195 234 v 24 M 201 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="198" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 195 296 v -24 M 201 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="220" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 217 234 v 24 M 223 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="220" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 217 296 v -24 M 223 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="242" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 239 234 v 24 M 245 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="242" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 239 296 v -24 M 245 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="264" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 261 234 v 24 M 267 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="264" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 261 296 v -24 M 267 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="286" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 283 234 v 24 M 289 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="286" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 283 296 v -24 M 289 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="308" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 305 234 v 24 M 311 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="308" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 305 296 v -24 M 311 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="330" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 327 234 v 24 M 333 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="330" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 327 296 v -24 M 333 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="352" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 349 234 v 24 M 355 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="352" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 349 296 v -24 M 355 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="374" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 371 234 v 24 M 377 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="374" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 371 296 v -24 M 377 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="396" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 393 234 v 24 M 399 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="396" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 393 296 v -24 M 399 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="418" cy="225" r="9" fill="#f2cc8f"/>
+  <path d="M 415 234 v 24 M 421 234 v 24" stroke="#f2cc8f" stroke-width="3"/>
+  <circle cx="418" cy="305" r="9" fill="#f2cc8f"/>
+  <path d="M 415 296 v -24 M 421 296 v -24" stroke="#f2cc8f" stroke-width="3"/>
+  <!-- The protein, crossing the membrane -->
+  <path d="M 100 175 C 150 165, 165 190, 170 230 L 175 300 C 180 360, 230 360, 235 300
+           L 240 230 C 245 165, 295 165, 300 230 L 305 300 C 310 345, 360 355, 420 345"
+        fill="none" stroke="#e07a5f" stroke-width="14" stroke-linecap="round"/>
+  <!-- The transmembrane parts -->
+  <path d="M 171 238 L 175 295 M 236 295 L 240 238 M 301 238 L 305 295"
+        stroke="#81b29a" stroke-width="22" stroke-linecap="round"/>
+  <!-- Outside and inside -->
+  <text x="420" y="190" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif"
+        font-weight="bold" font-size="30" fill="#f4f1de">out</text>
+  <text x="100" y="375" text-anchor="middle" font-family="DejaVu Sans, Verdana, Arial, sans-serif"
+        font-weight="bold" font-size="30" fill="#f4f1de">in</text>
+
+  <!-- Name of the package -->
+  <text x="259.3" y="469" text-anchor="middle"
+        font-family="DejaVu Sans, Verdana, Arial, sans-serif" font-weight="bold"
+        font-size="49" fill="#ffffff">pureseqtmr</text>
+</svg>

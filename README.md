@@ -1,4 +1,4 @@
-# `pureseqtmr`
+# `pureseqtmr` <img src="man/figures/logo.svg" align="right" height="139" alt="pureseqtmr logo" />
 
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/pureseqtmr)](https://cran.r-project.org/package=pureseqtmr)
 [![](http://cranlogs.r-pkg.org/badges/grand-total/pureseqtmr)]( https://CRAN.R-project.org/package=pureseqtmr)
