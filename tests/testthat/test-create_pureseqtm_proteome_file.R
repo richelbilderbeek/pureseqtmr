@@ -58,3 +58,34 @@ test_that("garbage gives an error", {
     "Character '!' is not a valid amino acid symbol"
   )
 })
+
+test_that("absent FASTA file gives an error", {
+  expect_error(
+    create_pureseqtm_proteome_file("absent.fasta"),
+    "FASTA file 'absent.fasta' not found"
+  )
+})
+
+test_that("PureseqTM failing gives an error", {
+  # Create a fake PureseqTM installation that always fails
+  folder_name <- tempfile()
+  pureseqtm_folder <- file.path(folder_name, "PureseqTM_Package")
+  dir.create(pureseqtm_folder, recursive = TRUE)
+  for (script_name in c("PureseqTM.sh", "PureseqTM_proteome.sh")) {
+    script_filename <- file.path(pureseqtm_folder, script_name)
+    writeLines(
+      c("#!/bin/sh", "echo 'Something went wrong'", "exit 1"),
+      script_filename
+    )
+    Sys.chmod(script_filename, mode = "0755")
+  }
+  fasta_filename <- get_example_filename("1bhaA.fasta")
+  expect_error(
+    create_pureseqtm_proteome_file(
+      fasta_filename = fasta_filename,
+      folder_name = folder_name
+    ),
+    "PureseqTM error when running commands"
+  )
+  unlink(folder_name, recursive = TRUE)
+})

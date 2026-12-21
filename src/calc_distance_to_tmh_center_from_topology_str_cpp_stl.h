@@ -6,7 +6,6 @@
 #include <vector>
 
 // Do not export, this a C++ helper function
-bool are_all_nan(const std::vector<double>& values);
 
 //' Use Rcpp to calculate the distance to a TMH center
 //' @param topology_str a topology as a string

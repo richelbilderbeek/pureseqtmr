@@ -7,16 +7,6 @@
 #include <cmath>
 #include <limits>
 
-bool are_all_nan(const std::vector<double>& values)
-{
-  const int n_values{static_cast<int>(values.size())};
-  return n_values == std::count_if(
-    std::begin(values),
-    std::end(values),
-    [](const double x) { return std::isnan(x); }
-  );
-}
-
 std::vector<double> calc_distance_to_tmh_center_from_topology_str_cpp_stl(
   const std::string& topology_str
 )

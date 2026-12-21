@@ -35,7 +35,8 @@ Suggests:
     knitr,
     markdown,
     rmarkdown,
-    profvis
+    profvis,
+    withr
 URL: https://github.com/richelbilderbeek/pureseqtmr/
 BugReports: https://github.com/richelbilderbeek/pureseqtmr/issues
 VignetteBuilder: knitr

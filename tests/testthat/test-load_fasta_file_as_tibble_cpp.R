@@ -169,3 +169,14 @@ test_that("Compare speed", {
     }
   })
 })
+
+test_that("absent FASTA file gives an error", {
+  expect_error(
+    load_fasta_file_as_tibble_cpp("absent.fasta"),
+    "FASTA file not found at path absent.fasta"
+  )
+  expect_error(
+    load_fasta_file_as_tibble_cpp_raw("absent.fasta"), # nolint internal function
+    "FASTA file not found at path absent.fasta"
+  )
+})

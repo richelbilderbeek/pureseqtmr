@@ -119,3 +119,35 @@ test_that("Cannot do too short proteins", {
     "A protein sequence must contain at least three amino acids"
   )
 })
+
+test_that("warn if topology has a different length than its sequence", {
+  # Create a fake PureseqTM installation that gives a too short topology
+  folder_name <- tempfile()
+  pureseqtm_folder <- file.path(folder_name, "PureseqTM_Package")
+  dir.create(pureseqtm_folder, recursive = TRUE)
+  for (script_name in c("PureseqTM.sh", "PureseqTM_proteome.sh")) {
+    script_filename <- file.path(pureseqtm_folder, script_name)
+    # Writes '>name', the sequence and a topology of length 1
+    # to the file after '-o'
+    writeLines(
+      c(
+        "#!/bin/sh",
+        "head -n 2 \"$2\" > \"$4\"",
+        "echo 0 >> \"$4\""
+      ),
+      script_filename
+    )
+    Sys.chmod(script_filename, mode = "0755")
+  }
+  fasta_filename <- get_example_filename("1bhaA.fasta")
+  warnings <- capture_warnings(
+    predict_topology(fasta_filename, folder_name = folder_name)
+  )
+  expect_equal(2, length(warnings))
+  expect_match(
+    warnings[1],
+    "Protein sequence and topology has a different length for indices: 1"
+  )
+  expect_match(warnings[2], "index 1: sequence length: .*, topology length: 1")
+  unlink(folder_name, recursive = TRUE)
+})
