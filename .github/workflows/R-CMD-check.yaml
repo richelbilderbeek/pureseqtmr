@@ -59,6 +59,8 @@ jobs:
         shell: Rscript {0}
 
       - name: Test coverage
+        env:
+          INSTALL_PURESEQTM: ${{ matrix.install_pureseqtm }}
         run: if [[ "$INSTALL_PURESEQTM" == true ]]; then Rscript -e 'covr::codecov()'; fi
 
       - name: Lint
