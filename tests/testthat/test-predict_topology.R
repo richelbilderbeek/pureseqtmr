@@ -121,6 +121,8 @@ test_that("Cannot do too short proteins", {
 })
 
 test_that("warn if topology has a different length than its sequence", {
+  if (!is_pureseqtm_installed()) return()
+
   # Create a fake PureseqTM installation that gives a too short topology
   folder_name <- tempfile()
   pureseqtm_folder <- file.path(folder_name, "PureseqTM_Package")
