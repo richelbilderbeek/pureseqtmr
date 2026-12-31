@@ -67,6 +67,8 @@ test_that("absent FASTA file gives an error", {
 })
 
 test_that("PureseqTM failing gives an error", {
+  if (!is_pureseqtm_installed()) return()
+
   # Create a fake PureseqTM installation that always fails
   folder_name <- tempfile()
   pureseqtm_folder <- file.path(folder_name, "PureseqTM_Package")
