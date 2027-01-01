@@ -2,7 +2,7 @@
 
 Newest versions at top.
 
-## pureseqtmr 1.5 (unreleased)
+## pureseqtmr 1.5 (2027-01-01)
 
 ### NEW FEATURES
 

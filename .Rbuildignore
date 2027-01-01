@@ -12,4 +12,5 @@
 ^cpp$
 ^build-pureseqtmr-Desktop-Debug$
 ..Rcheck
-
+^docs$
+^zensical\.toml$
