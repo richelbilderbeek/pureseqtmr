@@ -5,7 +5,7 @@
 #' @param topology_str a topology as a string
 #' @return a vector with distances
 calc_distance_to_tmh_center_from_topology_str_cpp_stl <- function(topology_str) {
-    .Call('_pureseqtmr_calc_distance_to_tmh_center_from_topology_str_cpp_stl', PACKAGE = 'pureseqtmr', topology_str)
+    .Call(`_pureseqtmr_calc_distance_to_tmh_center_from_topology_str_cpp_stl`, topology_str)
 }
 
 #' Use Rcpp to load a FASTA file
@@ -13,6 +13,6 @@ calc_distance_to_tmh_center_from_topology_str_cpp_stl <- function(topology_str) 
 #' @return a list with two character vectors,
 #'   named 'name' and 'sequence'
 load_fasta_file_as_tibble_cpp_raw <- function(fasta_filename) {
-    .Call('_pureseqtmr_load_fasta_file_as_tibble_cpp_raw', PACKAGE = 'pureseqtmr', fasta_filename)
+    .Call(`_pureseqtmr_load_fasta_file_as_tibble_cpp_raw`, fasta_filename)
 }
 

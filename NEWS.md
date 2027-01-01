@@ -14,7 +14,8 @@ Newest versions at top.
 
 ### BUG FIXES
 
-  * None
+  * C++ functions can only be called by their registered symbol,
+    which fixes a CRAN NOTE, thanks CRAN. Fix #13
 
 ### DEPRECATED AND DEFUNCT
 
